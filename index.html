@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Study Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <h2>📚 StudyApp</h2>
+        <ul>
+            <li onclick="showSection('tasks')">Tasks</li>
+            <li onclick="showSection('timer')">Timer</li>
+            <li onclick="showSection('ai')">AI Assistant</li>
+        </ul>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main">
+
+        <!-- TASKS -->
+        <div id="tasks" class="section">
+            <h2>Study Tasks</h2>
+            <input type="text" id="taskInput" placeholder="Enter task...">
+            <button onclick="addTask()">Add</button>
+            <ul id="taskList"></ul>
+        </div>
+
+        <!-- TIMER -->
+        <div id="timer" class="section hidden">
+            <h2>Pomodoro Timer</h2>
+            <p id="time">60:00</p>
+            <button onclick="startTimer()">Start</button>
+        </div>
+
+        <!-- AI -->
+        <div id="ai" class="section hidden">
+            <h2>AI Study Assistant</h2>
+            <input type="text" id="question" placeholder="Ask a question...">
+            <button onclick="askAI()">Ask</button>
+            <p id="answer"></p>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
